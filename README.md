@@ -1,57 +1,37 @@
-# Hi, I'm Sadheed 👋
+# Hey, I'm Sadheed.
 
-**Software Developer | AI Engineering Enthusiast | Aspiring Cloud Engineer**
+I'm a Computer Science graduate interested in building software that solves real problems.
 
-I'm an Integrated MSc Computer Science graduate from Pondicherry University (2021–2026), interested in building practical software systems and exploring how AI can improve real-world applications.
+Most of my time goes into developing applications, working with backend systems, databases, and exploring practical applications of AI.
 
-I enjoy working across the stack, understanding how systems work behind the scenes, and solving engineering problems with maintainability and simplicity in mind.
+### What I'm building
 
-### 🚀 What I'm working on
+**AIVA ONE**  
+A business management platform I'm developing at Rivershore Trading. Working across application architecture, backend development, database design, and real business workflows.
 
-- **AIVA ONE ERP** – Developing a business management platform for real-world business workflows, covering sales, procurement, inventory and operations.
-- **LexNavigator** – Building a legal research assistant using Retrieval-Augmented Generation (RAG), hybrid search and vector databases.
-- Exploring cloud infrastructure, Linux, networking, deployment and system administration.
+**LexNavigator**  
+A legal chat assistant built around RAG, hybrid retrieval, vector search, and llm.
 
-### 🛠️ Technologies & Tools
+### Tech I work with
 
-**Languages**
-- Python, JavaScript, TypeScript, Java, C++
+`Python` · `TypeScript` · `JavaScript` · 
 
-**Frontend**
-- React, Next.js
+`Next.js` · `React` · `FastAPI` · `Node.js`
 
-**Backend**
-- FastAPI, Node.js, Express.js, REST APIs
+`PostgreSQL` · `MongoDB` · `pgvector`
 
-**Databases**
-- PostgreSQL, MongoDB, MySQL
+ `Git` · `Linux`
 
-**AI & Machine Learning**
-- LangChain, RAG, pgvector, Hybrid Search
+### Currently exploring
 
-**Tools & Infrastructure**
-- Git, GitHub, Docker, Linux, Microsoft 365
+Cloud infrastructure, Linux administration, networking, deployment, and application security.
 
-### 🎯 Current Learning Focus
+I'm interested in understanding systems beyond the application layer — how they're built, deployed, maintained, and secured.
 
-- Cloud infrastructure and deployment
-- Linux system administration
-- Networking fundamentals
-- Database architecture and security
-- Building reliable, maintainable backend systems
+### connect
 
-### 💡 My Approach
-
-I believe good engineering is about building solutions that solve actual problems without introducing unnecessary complexity.
-
-I'm particularly interested in the intersection of software engineering, AI and cloud infrastructure.
-
-### 📫 Connect with me
-
-- **LinkedIn:** https://www.linkedin.com/in/sadheed/
-- **GitHub:** https://github.com/Sadheed
-
+[LinkedIn](https://www.linkedin.com/in/sadheed/) · 
 
 ---
 
-*Always learning, building and improving.*
+*Build things. Understand how they work. Make them better.*
