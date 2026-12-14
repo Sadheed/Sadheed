@@ -48,9 +48,9 @@ I'm particularly interested in the intersection of software engineering, AI and 
 
 ### 📫 Connect with me
 
-- **LinkedIn:** [Add your LinkedIn URL]
-- **GitHub:** [Your GitHub profile URL]
-- **Location:** Qatar / India
+- **LinkedIn:** https://www.linkedin.com/in/sadheed/
+- **GitHub:** https://github.com/Sadheed
+
 
 ---
 
